@@ -1,3 +1,5 @@
+import FeaturedProjects from '../components/FeaturedProjects'
+import TopSkills from '../components/TopSkills'
 import { Link } from 'react-router-dom'
 import StatCard from '../components/StatCard'
 import projects from '../data/projects'
@@ -35,6 +37,13 @@ function Overview() {
                 <StatCard label="Skills Listed" vlaue={skills.length} />
                 <StatCard label="Status" vlaue="Open to opportunities" />
             </section>
+
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+                <div className="lg:col-span-2">
+                    <FeaturedProjects />
+                </div>
+                <TopSkills />
+            </div>
         </div>
     )
 }
