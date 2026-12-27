@@ -6,7 +6,7 @@ const projects = [
         techStack: ['React', 'Tailwind CSS'],
         demoUrl: '',
         repoUrl: 'https://github.com/your-username/your-repo',
-        image: '',
+        image: '/images/project-1.webp',
         featured: true,
     },
     {

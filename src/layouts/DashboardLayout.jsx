@@ -14,6 +14,8 @@ function DashboardLayout() {
                     onClick={() => setIsOpen(!isOpen)}
                     arial-label="Toggle menu"
                     className="rounded p-2 hover:bg-slate-800"
+                    aria-expanded={isOpen}
+                    aria-controls="sidebar"
                 >
                     {isOpen ? '✕' : '☰'}
                 </button>

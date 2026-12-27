@@ -12,7 +12,7 @@ const links = [
 function Sidebar ({ isOpen, onNavigate }) {
     return (
         <aside
-            className={`${isOpen ? 'block' : 'hidden'} border-r border-slate-800 bg-slate-950 p-6 md:fixed md:inset-y-0 md:left-0 md:block md:w-64`}
+            id="sidebar" className={`${isOpen ? 'block' : 'hidden'} border-r border-slate-800 bg-slate-950 p-6 md:fixed md:inset-y-0 md:left-0 md:block md:w-64`}
         >
             <h2 className="mb-8 hidden text-xl font-bold md:block">Jaren</h2>
             <nav className="flex flex-col gap-1">
