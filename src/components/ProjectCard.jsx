@@ -16,14 +16,14 @@ function ProjectCard({ project }) {
             <p className="mt-2 flex-1 text-sm text-slate-400">{description}</p>
 
             <ul className="mt-4 flex flex-wrap gap-2">
-                {techStack.map((tech) => {
+                {techStack.map((tech) => (
                     <li
                         key={tech}
                         className="rounded-full bg-slate-800 px-2.5 py-1 text-xs text-slate-300"
                     >
                         {tech}
                     </li>
-                })}
+                ))}
             </ul>
 
             <div className="mt-4 flex gap-4 text-sm">
