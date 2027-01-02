@@ -32,10 +32,10 @@ function Overview() {
             </section>
 
             <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                <StatCard label="Projects" vlaue={projects.length} />
-                <StatCard label="Technologies Used" vlaue={technologies.size} />
-                <StatCard label="Skills Listed" vlaue={skills.length} />
-                <StatCard label="Status" vlaue="Open to opportunities" />
+                <StatCard label="Projects" value={projects.length} />
+                <StatCard label="Technologies Used" value={technologies.size} />
+                <StatCard label="Skills Listed" value={skills.length} />
+                <StatCard label="Status" value="Open to opportunities" />
             </section>
 
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">

@@ -14,9 +14,9 @@ function FeaturedProjects() {
                 </Link>
             </div>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                {featured.map((p) => {
-                    <ProjectCard key={p.id} projects={p} />
-                })}
+                {featured.map((p) => (
+                    <ProjectCard key={p.id} project={p} />
+                ))}
             </div>
         </section>
     )

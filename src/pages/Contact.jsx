@@ -1,3 +1,4 @@
+import { validate } from '../utils/validateContact';
 import { useState } from "react";
 
 const FORM_ENDPOINT = "https://formspree.io/f/xoewkzeb";
@@ -6,16 +7,6 @@ const emptyForm = { name: "", email: "", message: "", _gotcha: "" };
 
 const inputClass =
     "mt-1 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm outline-none focus:border-blue-500";
-
-function validate({ name, email, message }) {
-    const errors = {};
-    if (!name.trim()) errors.name = "Please enter your name.";
-    if (!email.trim()) errors.email = "Please enter your email.";
-    else if (!/^\S+@\S+\.\S+$/.test(email))
-        errors.email = "That email doesn't look right.";
-    if (!message.trim()) errors.message = "Please write a message.";
-    return errors;
-}
 
 function Contact() {
     const [values, setValues] = useState(emptyForm);

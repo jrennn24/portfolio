@@ -7,7 +7,7 @@ const projects = [
         demoUrl: '',
         repoUrl: 'https://github.com/your-username/your-repo',
         image: '/images/project-1.webp',
-        featured: true,
+        featured: true
     },
     {
         id: 'project-2',
@@ -17,7 +17,7 @@ const projects = [
         demoUrl: '',
         repoUrl: 'https://github.com/your-username/your-repo',
         image: '',
-        featured: true,
+        featured: true
     },
     {
         id: 'project-3',
@@ -27,7 +27,7 @@ const projects = [
         demoUrl: '',
         repoUrl: 'https://github.com/your-username/your-repo',
         image: '',
-        featured: false,
+        featured: false
     },
 ]
 
